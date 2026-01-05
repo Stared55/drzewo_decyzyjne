@@ -1,0 +1,8 @@
+25, 2000.5, Student, Tak
+25; 2000.5; Student; Tak
+30 | 5000.0 | Pracuje | Nie
+30   5000.0   Pracuje   Nie
+40, 2000.5, Emeryt, Nie
+25, 5000.0, Pracuje, Tak
+30; 2000.5; Student; Nie
+40 | 5000.0 | Emeryt | Tak

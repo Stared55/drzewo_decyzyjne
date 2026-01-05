@@ -1,0 +1,14 @@
+Słonecznie, Gorąco, Wysoka, Słaby, Nie
+Słonecznie, Gorąco, Wysoka, Silny, Nie
+Pochmurno, Gorąco, Wysoka, Słaby, Tak
+Deszcz, Łagodnie, Wysoka, Słaby, Tak
+Deszcz, Chłodno, Normalna, Słaby, Tak
+Deszcz, Chłodno, Normalna, Silny, Nie
+Pochmurno, Chłodno, Normalna, Silny, Tak
+Słonecznie, Łagodnie, Wysoka, Słaby, Nie
+Słonecznie, Chłodno, Normalna, Słaby, Tak
+Deszcz, Łagodnie, Normalna, Słaby, Tak
+Słonecznie, Łagodnie, Normalna, Silny, Tak
+Pochmurno, Łagodnie, Wysoka, Silny, Tak
+Pochmurno, Gorąco, Normalna, Słaby, Tak
+Deszcz, Łagodnie, Wysoka, Silny, Nie

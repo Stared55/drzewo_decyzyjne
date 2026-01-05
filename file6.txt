@@ -1,0 +1,5 @@
+A, A, Tak
+A, A, Tak
+A, A, Nie
+B, B, Nie
+B, A, Nie
